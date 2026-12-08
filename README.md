@@ -1,102 +1,38 @@
-# 欢迎使用你的秒哒应用代码包
-秒哒应用链接
-    URL:https://www.miaoda.cn/projects/app-a5aanwd65h4x
+# 极客互动 · 企业微信ipad协议全量功能API调用
 
-## 介绍
+## 项目介绍
+极客互动专注企业微信ipad协议API逆向研发，面向企业服务商、SaaS 厂商、运营团队提供稳定、高可用的消息与客户管理对接能力。
+方案支持多账号并发管理、消息收发、客户与客户群运维、回调事件推送、业务系统打通等场景，助力企业快速搭建自有客服、营销、工单、RPA 自动化平台，降低企微业务开发成本。
 
-项目介绍
+## ✨ 核心能力
+- 多实例账号集群管理，稳定长连接
+- 消息双向收发、媒体消息、回调推送
+- 客户、客户群资料与成员关系管理
+- 开放 HTTP API，可快速对接 Java / Python / 各类业务系统
+- 配套运维面板、状态监控、日志、限流风控策略
+- 支持私有化部署与 SaaS 接入两种模式
 
-## 目录结构
+## 🌐 官网
+https://www.jikehudong.com
 
-```
-├── README.md # 说明文档
-├── components.json # 组件库配置
-├── index.html # 入口文件
-├── package.json # 包管理
-├── postcss.config.js # postcss 配置
-├── public # 静态资源目录
-│   ├── favicon.png # 图标
-│   └── images # 图片资源
-├── src # 源码目录
-│   ├── App.tsx # 入口文件
-│   ├── components # 组件目录
-│   ├── contexts # 上下文目录
-│   ├── db # 数据库配置目录
-│   ├── hooks # 通用钩子函数目录
-│   ├── index.css # 全局样式
-│   ├── layout # 布局目录
-│   ├── lib # 工具库目录
-│   ├── main.tsx # 入口文件
-│   ├── routes.tsx # 路由配置
-│   ├── pages # 页面目录
-│   ├── services  # 数据库交互目录
-│   ├── types   # 类型定义目录
-├── tsconfig.app.json  # ts 前端配置文件
-├── tsconfig.json # ts 配置文件
-├── tsconfig.node.json # ts node端配置文件
-└── vite.config.ts # vite 配置文件
-```
+## 🧑‍💼 商务与技术咨询
+客服：Mrzhu0107
 
-## 技术栈
+<img width="652" height="648" alt="微信二维码" src="https://github.com/user-attachments/assets/94258ef4-c081-456e-9126-9bb11fb6ecd1" />
 
-Vite、TypeScript、React、Supabase
+## 🧪 免费试用流程
+1. 联系客服提交企业资质与业务场景说明
+2. 审核通过后开通试用环境，提供接口文档与测试账号
+3. 基于示例 Demo 对接调试，体验完整 API 能力
+4. 试用结束后可评估正式版本、私有化部署方案
 
-## 本地开发
+## ⚠️ 重要声明
+- 本方案为企业业务数字化工具，不提供任何违规营销、骚扰、批量风控规避类能力。
+- 用户必须保证使用场景合法合规，自行承担业务侧数据安全与合规责任。
+- 本项目和企业微信官方无任何关联，请优先使用企业微信官方开放接口。
+- 禁止用于未经许可的批量骚扰、数据爬取、违反平台规则的行为。
 
-### 如何在本地编辑代码？
-
-您可以选择 [VSCode](https://code.visualstudio.com/Download) 或者您常用的任何 IDE 编辑器，唯一的要求是安装 Node.js 和 npm.
-
-### 环境要求
-
-```
-# Node.js ≥ 20
-# npm ≥ 10
-例如：
-# node -v   # v20.18.3
-# npm -v    # 10.8.2
-```
-
-具体安装步骤如下：
-
-### 在 Windows 上安装 Node.js
-
-```
-# Step 1: 访问Node.js官网：https://nodejs.org/，点击下载后，会根据你的系统自动选择合适的版本（32位或64位）。
-# Step 2: 运行安装程序：下载完成后，双击运行安装程序。
-# Step 3: 完成安装：按照安装向导完成安装过程。
-# Step 4: 验证安装：在命令提示符（cmd）或IDE终端（terminal）中输入 node -v 和 npm -v 来检查 Node.js 和 npm 是否正确安装。
-```
-
-### 在 macOS 上安装 Node.js
-
-```
-# Step 1: 使用Homebrew安装（推荐方法）：打开终端。输入命令brew install node并回车。如果尚未安装Homebrew，需要先安装Homebrew，
-可以通过在终端中运行如下命令来安装：
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-或者使用官网安装程序：访问Node.js官网。下载macOS的.pkg安装包。打开下载的.pkg文件，按照提示完成安装。
-# Step 2: 验证安装：在命令提示符（cmd）或IDE终端（terminal）中输入 node -v 和 npm -v 来检查 Node.js 和 npm 是否正确安装。
-```
-
-### 安装完后按照如下步骤操作：
-
-```
-# Step 1: 下载代码包
-# Step 2: 解压代码包
-# Step 3: 用IDE打开代码包，进入代码目录
-# Step 4: IDE终端输入命令行，安装依赖：npm i
-# Step 5: IDE终端输入命令行，启动开发服务器：npm run dev -- --host 127.0.0.1
-```
-
-### 如何开发后端服务？
-
-配置环境变量，安装相关依赖
-如需使用数据库，请使用 supabase 官方版本或自行部署开源版本的 Supabase
-
-### 如何配置应用中的三方 API？
-
-具体三方 API 调用方法，请参考帮助文档：[源码导出](https://cloud.baidu.com/doc/MIAODA/s/Xmewgmsq7)，了解更多详细内容。
-
-## 了解更多
-
-您也可以查看帮助文档：[源码导出](https://cloud.baidu.com/doc/MIAODA/s/Xmewgmsq7)，了解更多详细内容。
+## 📄 合作方式
+- 短期试用、按量调用
+- 独立私有化部署交付
+- OEM / 渠道合作、定制开发
